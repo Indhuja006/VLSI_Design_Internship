@@ -1,0 +1,7 @@
+TEST, DESCRIPTION, EXPECTED, OBSERVED, RESULT
+T01, Normal binary input, ACCEPTED, ACCEPTED, PASS
+T02, Missing/empty input_a, REJECTED, REJECTED, PASS
+  detail: T02: missing/empty field 'input_a'
+T03, Constraint violation: input_a=2, REJECTED, REJECTED, PASS
+  detail: T03: 'input_a' must be 0 or 1, got '2'
+SUMMARY: 3/3 CSV validation tests passed.

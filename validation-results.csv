@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal binary input accepted and expected_output=1,ACCEPTED; output=1,ACCEPTED; output=1,PASS,"csv_validation_log.txt; T01 fixture"
+T02,Missing or empty input_a,REJECTED,REJECTED,PASS,"csv_validation_log.txt; T02 fixture"
+T03,Constraint violation input_a=2,REJECTED,REJECTED,PASS,"csv_validation_log.txt; T03 fixture"
